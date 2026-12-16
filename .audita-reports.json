@@ -2,6 +2,16 @@
   "version": 2,
   "reports": [
     {
+      "key": "agentic-final/2026-11-oly-bankers-guild/final",
+      "project": "Bankers Guild",
+      "date": "2026-12-08",
+      "omitGithubLinks": true,
+      "type": "Agentic AI final review",
+      "category": "Tokenomics",
+      "md": "md/tokenomics/2026/oly-bankers-guild/OLY-Bankers-Guild-Agentic-2026-12-08-Security-Review.md",
+      "pdf": "pdf/tokenomics/2026/oly-bankers-guild/OLY-Bankers-Guild-Agentic-2026-12-08-Security-Review.pdf"
+    },
+    {
       "key": "agentic/2026-09-iceberg-prop-trading/initial",
       "project": "Iceberg",
       "date": "2026-09-29",
@@ -183,6 +193,26 @@
       "md": "md/rwas/2026/olympusx-robinhood/OLY Stock Vault Robinhood Chain 2026-10-15 Security Review.md",
       "pdf": "pdf/rwas/2026/olympusx-robinhood/OLY Stock Vault Robinhood Chain 2026-10-15 Security Review.pdf",
       "scope": "Robinhood Chain"
+    },
+    {
+      "key": "manual-final/2026-11-oly-bankers-guild-manual/final",
+      "project": "Bankers Guild",
+      "date": "2026-12-08",
+      "omitGithubLinks": true,
+      "type": "Manual Review",
+      "category": "Tokenomics",
+      "md": "md/tokenomics/2026/oly-bankers-guild-manual/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review.md",
+      "pdf": "pdf/tokenomics/2026/oly-bankers-guild-manual/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review.pdf"
+    },
+    {
+      "key": "manual-final/2026-12-oly-bankers-guild-manual-2/final",
+      "project": "Bankers Guild",
+      "date": "2026-12-08",
+      "omitGithubLinks": true,
+      "type": "Manual Review",
+      "category": "Tokenomics",
+      "md": "md/tokenomics/2026/oly-bankers-guild-manual-2/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review-Follow-Up.md",
+      "pdf": "pdf/tokenomics/2026/oly-bankers-guild-manual-2/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review-Follow-Up.pdf"
     }
   ]
 }

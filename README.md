@@ -31,6 +31,9 @@ We are ethical, dynamic and innovative in our approach. Collaboration with the c
 
 | Project | Category | Report | Date | Review type |
 | --- | --- | --- | --- | --- |
+| Bankers Guild | Tokenomics | [PDF](<pdf/tokenomics/2026/oly-bankers-guild/OLY-Bankers-Guild-Agentic-2026-12-08-Security-Review.pdf>) | 2026‑12‑08 | Agentic AI final review |
+| Bankers Guild | Tokenomics | [PDF](<pdf/tokenomics/2026/oly-bankers-guild-manual/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review.pdf>) | 2026‑12‑08 | Manual Review |
+| Bankers Guild | Tokenomics | [PDF](<pdf/tokenomics/2026/oly-bankers-guild-manual-2/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review-Follow-Up.pdf>) | 2026‑12‑08 | Manual Review (Follow-Up) |
 | OLY Stock Vault | RWAs | [PDF](<pdf/rwas/2026/olympusx-robinhood/OLY%20Stock%20Vault%20Robinhood%20Chain%202026-10-15%20Security%20Review.pdf>) | 2026‑10‑15 | Manual Review |
 | Inflow: Protocol X ($IPX) | DEXs | [PDF](<pdf/dexs/2026/inflowprotocolx/Inflow%20Protocol%20X%20IPX%202026-10-01%20Security%20Review.pdf>) | 2026‑10‑01 | Manual Review |
 | Iceberg | Trading | [PDF](<pdf/trading/2026/iceberg-prop-trading/Iceberg%202026-09-29%20Security%20Review.pdf>) | 2026‑09‑29 | Agentic findings |
@@ -105,10 +108,13 @@ We are ethical, dynamic and innovative in our approach. Collaboration with the c
 </details>
 
 <details>
-<summary>Tokenomics (7 reports)</summary>
+<summary>Tokenomics (10 reports)</summary>
 
 | Project | Category | Report | Date | Review type |
 | --- | --- | --- | --- | --- |
+| Bankers Guild | Tokenomics | [PDF](<pdf/tokenomics/2026/oly-bankers-guild/OLY-Bankers-Guild-Agentic-2026-12-08-Security-Review.pdf>) | 2026‑12‑08 | Agentic AI final review |
+| Bankers Guild | Tokenomics | [PDF](<pdf/tokenomics/2026/oly-bankers-guild-manual/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review.pdf>) | 2026‑12‑08 | Manual Review |
+| Bankers Guild | Tokenomics | [PDF](<pdf/tokenomics/2026/oly-bankers-guild-manual-2/OLY-Bankers-Guild-2026-12-08-Manual-Security-Review-Follow-Up.pdf>) | 2026‑12‑08 | Manual Review (Follow-Up) |
 | OLY | Tokenomics | [PDF](<pdf/tokenomics/2026/olympusx/OLY%202026-08-31%20Security%20Review.pdf>) | 2026‑08‑31 | Manual Review |
 | Neo Pepe | Tokenomics | [PDF](<pdf/tokenomics/2025/neo-pepe/NeoPepeSecurityAudit_16June2025.pdf>) | 2025‑06‑16 | Manual Review |
 | xNFP | Tokenomics | [PDF](<pdf/tokenomics/2024/xnfp/xNFP_SecurityAudit_Feb2024_D2.pdf>) | 2024‑02‑13 | Manual Review |
